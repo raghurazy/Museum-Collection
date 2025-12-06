@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #0f0f0b;
+    padding: 30px;
+    color: #1a1a1a;
+}
+
+.wrapper {
+    width: 95%;
+    margin: auto;
+    border: 2px solid #6c6a60;
+    border-radius: 24px;
+    padding: 25px;
+    background: #1c1c16;
+}
+
+.navbar {
+    background: #0f0f0b;
+    border-radius: 22px;
+    padding: 12px 20px;
+    border: 2px solid #6d6d64;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar button {
+    padding: 9px 20px;
+    border-radius: 20px;
+    border: 2px solid #6d6d64;
+    background: transparent;
+    color: #eae6db;
+    font-size: 15px;
+}
+
+.nav-center button {
+    margin-right: 10px;
+}
+
+.nav-center .active {
+    background: #ece8db;
+    color: #000;
+}
+
+.contact-btn {
+    background: #ece8db;
+    color: #000;
+}
+
+.grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.card {
+    border: 2px solid #6d6d64;
+    border-radius: 20px;
+    padding: 22px;
+    background: #efe7d8;
+}
+
+.card h2 {
+    font-size: 27px;
+    line-height: 1.25;
+    margin: 12px 0 15px 0;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 13px;
+    background: #e4dcc7;
+    padding: 4px 12px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.green {
+    background: #d5d8aa;
+}
+
+.art-img,
+.small-img,
+.top-img {
+    width: 100%;
+    border-radius: 16px;
+    margin: 10px 0 20px 0;
+}
+
+.small-img {
+    margin-top: 15px;
+}
+
+.desc {
+    font-size: 13px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #4b3a2b;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.meta {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+    padding: 10px 0;
+}
+
+.meta .bold {
+    font-weight: 700;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.arrow {
+    font-size: 18px;
+}
